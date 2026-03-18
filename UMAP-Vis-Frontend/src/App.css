@@ -1,0 +1,19 @@
+.title {
+  font-size: 32px;
+  z-index: 10;
+  font-weight: 600;
+  color: var(--text-h);
+  background-color: rgb(100, 100, 255);
+  padding: 12px 24px;
+  border-radius: 8px;
+}
+
+.plot-wrapper{
+  z-index: 0;
+}
+
+.app-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
